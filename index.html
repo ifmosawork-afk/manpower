@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AM Manpower | Workforce Solutions &amp; Global Talent Recruitment</title>
+  <meta name="description" content="AM Manpower supplies skilled workers to every sector — from administration and agriculture to healthcare, IT, hospitality and skilled trades. Local and international candidates sourced globally with visa pathway guidance.">
+  <link rel="canonical" href="https://manpower.am-internationalgroup.com/">
+  <meta name="theme-color" content="#0e0e10">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AM Manpower">
+  <meta property="og:title" content="AM Manpower | Workforce Solutions &amp; Global Talent Recruitment">
+  <meta property="og:description" content="Skilled workers for every sector — sourced locally and internationally, from North America, Europe, Asia, Africa and Oceania.">
+  <meta property="og:url" content="https://manpower.am-internationalgroup.com/">
+  <meta property="og:image" content="https://manpower.am-internationalgroup.com/assets/images/manpower-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="AM Manpower logo over a professional team">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AM Manpower | Workforce Solutions &amp; Global Talent">
+  <meta name="twitter:description" content="Skilled workers for every sector — sourced locally and internationally.">
+  <meta name="twitter:image" content="https://manpower.am-internationalgroup.com/assets/images/manpower-og.jpg">
+
+  <link rel="icon" type="image/webp" href="/manpower-logo.webp">
+  <link rel="apple-touch-icon" href="/manpower-logo.webp">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500;600&display=swap">
+
+  <link rel="stylesheet" href="https://am-internationalgroup.com/style.css">
+
+  <style>
+    /* Sectors grid — text only, no images */
+    .sectors {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .sectors li {
+      background: var(--graphite);
+      padding: 1.4rem 1.2rem;
+      font-family: var(--font-display);
+      font-size: 1.1rem;
+      color: var(--silver-light);
+      line-height: 1.3;
+      transition: background-color 0.4s var(--ease);
+    }
+    .sectors li:hover { background: var(--graphite-2); }
+
+    /* Regions pills */
+    .regions {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+      list-style: none;
+      margin: 0 0 2rem;
+      padding: 0;
+    }
+    .regions li {
+      background: var(--graphite);
+      padding: 1.4rem 1rem;
+      text-align: center;
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      color: var(--silver-light);
+      letter-spacing: 0.01em;
+    }
+
+    /* Example cards — text only */
+    .talent-examples {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.25rem;
+      margin-bottom: 2rem;
+    }
+    .talent-example {
+      padding: 1.6rem 1.5rem;
+      background: var(--graphite);
+      border: 1px solid var(--line);
+      border-top: 2px solid var(--line-strong);
+      transition: border-color 0.4s var(--ease), transform 0.4s var(--ease);
+    }
+    .talent-example:hover {
+      border-color: var(--line-strong);
+      border-top-color: var(--silver);
+      transform: translateY(-3px);
+    }
+    .talent-example-role {
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      color: var(--silver-light);
+      margin: 0 0 0.4rem;
+      line-height: 1.15;
+    }
+    .talent-example-loc {
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--text-dim);
+      margin: 0;
+    }
+
+    .talent-note {
+      max-width: 44rem;
+      font-size: 0.98rem;
+      color: var(--text-muted);
+      margin: 0;
+    }
+    .talent-note strong { color: var(--silver-light); font-weight: 500; }
+
+    @media (max-width: 1024px) {
+      .sectors { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .regions { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .talent-examples { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 720px) {
+      .sectors { grid-template-columns: 1fr; }
+      .regions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .sectors li { padding: 1.1rem 1rem; font-size: 1rem; }
+    }
+  </style>
+
+  <link rel="preload" as="image"
+        href="https://images.unsplash.com/photo-1787321280637-81ce957b60e7?q=80&w=694&auto=format&fit=crop"
+        fetchpriority="high">
+
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="https://am-internationalgroup.com/script.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "EmploymentAgency",
+    "name": "AM Manpower",
+    "url": "https://manpower.am-internationalgroup.com/",
+    "logo": "https://manpower.am-internationalgroup.com/manpower-logo.webp",
+    "description": "AM Manpower supplies skilled workers to every sector — local and international candidates sourced globally, with visa pathway guidance.",
+    "email": "info@am-internationalgroup.com",
+    "telephone": "+44 7943 146345",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Hawkins Road",
+      "addressLocality": "London",
+      "postalCode": "NW10 9DF",
+      "addressCountry": "GB"
+    },
+    "parentOrganization": {
+      "@type": "Organization",
+      "name": "AM International Group",
+      "url": "https://am-internationalgroup.com/"
+    },
+    "areaServed": ["Worldwide"],
+    "makesOffer": [
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Local Recruitment" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "International Recruitment" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Visa Pathway Guidance" } }
+    ]
+  }
+  </script>
+</head>
+<body class="has-hero manpower-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="AM Manpower — home">
+        <img class="brand-mark" src="/manpower-logo.webp" width="720" height="851" alt="">
+        <span class="brand-text">
+          <span class="brand-name">AM Manpower</span>
+          <span class="brand-sub">Group</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="visually-hidden">Open menu</span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#home" data-section="home">Home</a></li>
+          <li><a class="nav-link" href="#about" data-section="about">About</a></li>
+          <li><a class="nav-link" href="#sectors" data-section="sectors">Sectors</a></li>
+          <li><a class="nav-link" href="#talent" data-section="talent">Global Talent</a></li>
+          <li><a class="nav-link" href="#contact" data-section="contact">Contact</a></li>
+          <li class="nav-cta">
+            <a class="btn btn-outline btn-sm" href="#contact" data-section="contact">Hire Workers</a>
+          </li>
+        </ul>
+
+        <div class="nav-panel-footer">
+          <a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a>
+          <a href="tel:+447943146345">+44 7943 146345</a>
+        </div>
+      </nav>
+
+      <div class="nav-backdrop" id="nav-backdrop" hidden></div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1787321280637-81ce957b60e7?q=80&w=694&auto=format&fit=crop"
+             width="1600" height="900" alt="" fetchpriority="high">
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">AM Manpower &middot; A Division of AM International Group</p>
+          <h1 id="hero-title" class="hero-title">
+            <span class="line">No Workers?</span>
+            <span class="line line-accent">No Problem.</span>
+            <span class="line">We Fill Every Role.</span>
+          </h1>
+          <p class="hero-lead">AM Manpower supplies skilled workers to every company in every sector &mdash; sourced locally or internationally from around the globe, with visa pathway guidance to make the transition smooth for the worker.</p>
+          <div class="hero-actions">
+            <a class="btn btn-silver" href="#sectors">See Sectors</a>
+            <a class="btn btn-outline" href="#contact">Hire Workers</a>
+          </div>
+        </div>
+
+        <figure class="hero-emblem">
+          <div class="emblem-frame">
+            <img src="/manpower-logo.webp" width="720" height="851" alt="AM Manpower logo">
+          </div>
+          <figcaption>Local &middot; Global &middot; Ready</figcaption>
+        </figure>
+      </div>
+
+      <a class="hero-scroll" href="#about" aria-label="Scroll to About">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- Sector band -->
+    <div class="sector-band" aria-hidden="true">
+      <div class="sector-track">
+        <span>North America</span><span>Europe</span><span>Asia</span><span>Africa</span><span>Oceania</span><span>Local Hiring</span><span>International Hiring</span><span>Visa Guidance</span>
+        <span>North America</span><span>Europe</span><span>Asia</span><span>Africa</span><span>Oceania</span><span>Local Hiring</span><span>International Hiring</span><span>Visa Guidance</span>
+      </div>
+    </div>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-media" data-reveal>
+          <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1631193816258-28b44b21e78b?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                 width="760" height="951" loading="lazy" decoding="async"
+                 alt="An empty office waiting for staff">
+          </div>
+          <div class="about-plate" aria-hidden="true">
+            <span class="plate-label">Every company</span>
+            <span class="plate-number">16</span>
+            <span class="plate-label">sectors covered</span>
+          </div>
+        </div>
+
+        <div class="about-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">01</span> About AM Manpower</p>
+          <h2 id="about-title" class="section-title">No workers? <em>No problem.</em></h2>
+          <p class="lead">We can help every company in every sector &mdash; from administration and agriculture to IT, healthcare, hospitality and skilled trades.</p>
+          <p>Whether you are expanding, starting up, or simply struggling to fill empty roles, AM Manpower sources the candidates you need &mdash; locally or internationally. We handle the search, the screening, and the transition so you can get on with the work.</p>
+
+          <ul class="pillars" aria-label="What AM Manpower does">
+            <li>Local</li>
+            <li>International</li>
+            <li>Visa Guidance</li>
+            <li>Every Sector</li>
+          </ul>
+
+          <div class="about-contact">
+            <p class="about-contact-label">Speak with the manpower team</p>
+            <a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a>
+            <a href="tel:+447943146345">+44 7943 146345</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SECTORS ============ -->
+    <section class="section divisions" id="sectors" aria-labelledby="sectors-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">02</span> Sectors We Cover</p>
+          <h2 id="sectors-title" class="section-title">Every company. <em>Every sector.</em></h2>
+          <p class="section-intro">We supply workers across every sector &mdash; from entry-level roles to senior specialists and leadership.</p>
+        </header>
+
+        <ul class="sectors" data-reveal>
+          <li>Administration</li>
+          <li>Agriculture</li>
+          <li>Construction &amp; Engineering</li>
+          <li>Corporate</li>
+          <li>Customer Service</li>
+          <li>Education</li>
+          <li>Healthcare</li>
+          <li>Hospitality</li>
+          <li>IT &amp; Tech</li>
+          <li>Management</li>
+          <li>Marketing</li>
+          <li>Research &amp; Science</li>
+          <li>Sales</li>
+          <li>Skilled Trades</li>
+          <li>Transport</li>
+          <li>Warehouse &amp; Factory</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ GLOBAL TALENT ============ -->
+    <section class="section about" id="talent" aria-labelledby="talent-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">03</span> Global Talent</p>
+          <h2 id="talent-title" class="section-title">Talent from <em>every continent</em>.</h2>
+          <p class="section-intro">We have talents from around the globe &mdash; always ready. Whether it is a skilled heart surgeon for a role in Australia or a software engineer in Dubai, we serve the whole world.</p>
+        </header>
+
+        <ul class="regions" data-reveal>
+          <li>North America</li>
+          <li>Europe</li>
+          <li>Asia</li>
+          <li>Africa</li>
+          <li>Oceania</li>
+        </ul>
+
+        <div class="talent-examples" data-reveal>
+          <article class="talent-example">
+            <h3 class="talent-example-role">Skilled Heart Surgeon</h3>
+            <p class="talent-example-loc">Placed in Australia</p>
+          </article>
+          <article class="talent-example">
+            <h3 class="talent-example-role">Software Engineer</h3>
+            <p class="talent-example-loc">Placed in Dubai</p>
+          </article>
+        </div>
+
+        <p class="talent-note" data-reveal>
+          We have experience finding <strong>local candidates</strong> and sourcing <strong>international candidates</strong> &mdash; and we can guide companies on <strong>visa pathways</strong>, making a smooth transition for the workers.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ EXPANDING OR STARTING UP ============ -->
+    <section class="section divisions" id="expanding" aria-labelledby="expanding-title">
+      <div class="container about-grid">
+        <div class="about-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">04</span> Expanding or Starting Up?</p>
+          <h2 id="expanding-title" class="section-title">Let us take the <em>hard part</em>.</h2>
+          <p class="lead">We know expanding or starting up is not easy. So let us take the hard part of filling empty roles.</p>
+          <p>Whether you need one specialist or an entire team, we source candidates who are ready to start &mdash; and we guide you through the whole process, from first search to first day. No jargon, no delays, no empty desks.</p>
+
+          <ul class="pillars" aria-label="What we take care of">
+            <li>Search</li>
+            <li>Screen</li>
+            <li>Place</li>
+            <li>Support</li>
+          </ul>
+
+          <div class="about-contact">
+            <p class="about-contact-label">Ready to fill your roles?</p>
+            <a href="#contact">Start an enquiry</a>
+          </div>
+        </div>
+
+        <div class="about-media" data-reveal>
+          <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                 width="760" height="951" loading="lazy" decoding="async"
+                 alt="A business team planning a hire">
+          </div>
+          <div class="about-plate" aria-hidden="true">
+            <span class="plate-label">From search</span>
+            <span class="plate-number">→</span>
+            <span class="plate-label">to first day</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PARTNER ============ -->
+    <section class="cta-band" id="partner" aria-labelledby="partner-title">
+      <div class="container cta-inner">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-index">05</span> Our Partner</p>
+          <h2 id="partner-title">Sourced via <em>Ifmosa Work</em>.</h2>
+          <p>We source these skilled workers via our partner <strong>ifmosawork.com</strong>. Visit their partnership page to work with us.</p>
+        </div>
+        <a class="btn btn-silver" href="https://ifmosawork.com/partnership/" target="_blank" rel="noopener">Partner with Ifmosa Work</a>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">06</span> Hire Workers</p>
+          <h2 id="contact-title" class="section-title">Let's Fill Your Roles.</h2>
+          <p class="lead">Send us the sector, the roles and the location &mdash; we will come back with candidates, timelines and next steps.</p>
+
+          <dl class="contact-details">
+            <div>
+              <dt>Email</dt>
+              <dd><a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a></dd>
+            </div>
+            <div>
+              <dt>Telephone</dt>
+              <dd><a href="tel:+447943146345">+44 7943 146345</a></dd>
+            </div>
+            <div>
+              <dt>Address</dt>
+              <dd>Hawkins Road, London UK NW10 9DF</dd>
+            </div>
+            <div>
+              <dt>Sector</dt>
+              <dd>Select the relevant sector in the form and we will route your enquiry to the right team.</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="form-panel" data-reveal>
+          <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+            <input type="hidden" name="access_key" value="7583fe1c-b44f-4757-bfa0-e66166a07b3f">
+            <input type="hidden" name="from_name" value="AM Manpower Website">
+            <input type="checkbox" name="botcheck" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+            <div class="form-row">
+              <div class="field">
+                <label for="f-name">Full Name <span class="req" aria-hidden="true">*</span></label>
+                <input id="f-name" type="text" name="name" placeholder="Full Name" autocomplete="name" required aria-describedby="f-name-error">
+                <p class="field-error" id="f-name-error"></p>
+              </div>
+              <div class="field">
+                <label for="f-company">Company Name</label>
+                <input id="f-company" type="text" name="company" placeholder="Company Name" autocomplete="organization">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="f-email">Email Address <span class="req" aria-hidden="true">*</span></label>
+                <input id="f-email" type="email" name="email" placeholder="Email Address" autocomplete="email" required aria-describedby="f-email-error">
+                <p class="field-error" id="f-email-error"></p>
+              </div>
+              <div class="field">
+                <label for="f-phone">Phone Number <span class="optional">(optional)</span></label>
+                <input id="f-phone" type="tel" name="phone" placeholder="Phone Number" autocomplete="tel" aria-describedby="f-phone-error">
+                <p class="field-error" id="f-phone-error"></p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="f-subject">Sector / Enquiry Type <span class="req" aria-hidden="true">*</span></label>
+              <div class="select-wrap">
+                <select id="f-subject" name="subject" required aria-describedby="f-subject-error">
+                  <option value="">Select Enquiry Type</option>
+                  <option value="Administration">Administration</option>
+                  <option value="Agriculture">Agriculture</option>
+                  <option value="Construction &amp; Engineering">Construction &amp; Engineering</option>
+                  <option value="Corporate">Corporate</option>
+                  <option value="Customer Service">Customer Service</option>
+                  <option value="Education">Education</option>
+                  <option value="Healthcare">Healthcare</option>
+                  <option value="Hospitality">Hospitality</option>
+                  <option value="IT &amp; Tech">IT &amp; Tech</option>
+                  <option value="Management">Management</option>
+                  <option value="Marketing">Marketing</option>
+                  <option value="Research &amp; Science">Research &amp; Science</option>
+                  <option value="Sales">Sales</option>
+                  <option value="Skilled Trades">Skilled Trades</option>
+                  <option value="Transport">Transport</option>
+                  <option value="Warehouse &amp; Factory">Warehouse &amp; Factory</option>
+                  <option value="Multiple Sectors / Not Sure">Multiple Sectors / Not Sure</option>
+                  <option value="General Manpower Enquiry">General Manpower Enquiry</option>
+                </select>
+              </div>
+              <p class="field-error" id="f-subject-error"></p>
+            </div>
+
+            <div class="field">
+              <label for="f-message">Hiring Details <span class="req" aria-hidden="true">*</span></label>
+              <textarea id="f-message" name="message" rows="5" placeholder="Tell us the roles, number of workers, location and start date" required aria-describedby="f-message-error"></textarea>
+              <p class="field-error" id="f-message-error"></p>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-silver btn-submit">
+                <span class="btn-label">Submit Enquiry</span>
+                <span class="btn-spinner" aria-hidden="true"></span>
+              </button>
+              <p class="form-note">Fields marked <span class="req">*</span> are required.</p>
+            </div>
+
+            <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+          </form>
+
+          <div class="form-success" id="form-success" hidden tabindex="-1">
+            <span class="success-mark" aria-hidden="true"></span>
+            <h3>Thank you. Your enquiry has been received.</h3>
+            <p>A member of the AM Manpower team will be in touch with you shortly.</p>
+            <button type="button" class="btn btn-outline" id="form-reset">Send another enquiry</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand brand--footer" href="#home" aria-label="AM Manpower — home">
+            <img class="brand-mark" src="/manpower-logo.webp" width="720" height="851" alt="">
+            <span class="brand-text">
+              <span class="brand-name">AM Manpower</span>
+              <span class="brand-sub">Group</span>
+            </span>
+          </a>
+          <p>AM Manpower supplies skilled workers to every company in every sector — local and international candidates sourced globally, with visa pathway guidance. A division of AM International Group.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Manpower</h3>
+          <ul>
+            <li><a href="#sectors">Sectors We Cover</a></li>
+            <li><a href="#talent">Global Talent</a></li>
+            <li><a href="#expanding">Expanding or Starting Up</a></li>
+            <li><a href="#partner">Partner — Ifmosa Work</a></li>
+            <li><a href="#contact">Hire Workers</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Group Divisions</h3>
+          <ul>
+            <li><a href="https://construction.am-internationalgroup.com">AM Construction</a></li>
+            <li><a href="https://marketing.am-internationalgroup.com">AM Marketing</a></li>
+            <li><a href="https://tourism.am-internationalgroup.com">AM Tourism</a></li>
+            <li><a href="https://properties.am-internationalgroup.com">AM Properties</a></li>
+            <li><a href="https://fmcg.am-internationalgroup.com">AM FMCG &amp; Commodities</a></li>
+            <li><a href="https://logistics.am-internationalgroup.com">AM Logistics</a></li>
+            <li><a href="https://investments.am-internationalgroup.com">AM Investments</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Contact</h3>
+          <ul class="footer-contact">
+            <li><span>Email</span><a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a></li>
+            <li><span>Telephone</span><a href="tel:+447943146345">+44 7943 146345</a></li>
+            <li><span>Group</span><a href="https://am-internationalgroup.com">am-internationalgroup.com</a></li>
+            <li><span>Address</span>Hawkins Road, London UK NW10 9DF</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="year">2025</span> AM International Group. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="https://am-internationalgroup.com/privacy.html">Privacy Policy</a>
+          <a href="https://am-internationalgroup.com/terms.html">Terms of Use</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
